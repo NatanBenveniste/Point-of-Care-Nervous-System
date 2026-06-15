@@ -70,7 +70,7 @@ void WebManager::handleRoot() {
 }
 
 void WebManager::startScreen(const float vBat) {
-    pageTitle = "67 HRV MONITOR";
+    pageTitle = "HRV MONITOR";
 
     pageMessage =
         batteryHtml(vBat) +

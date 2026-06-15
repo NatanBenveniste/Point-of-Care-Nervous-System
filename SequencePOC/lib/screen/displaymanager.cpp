@@ -74,8 +74,7 @@ void DisplayManager::startScreen(const float vBat) {
 
     display.setFont(&FreeSerifBold9pt7b);
     display.setTextSize(2);
-    centerText("67 HRV", 125);
-    centerText("MONITOR", 158);
+    centerText("HRV MONITOR", 150);
 
     display.setTextSize(1);
     display.setFont(&FreeSerif12pt7b);
