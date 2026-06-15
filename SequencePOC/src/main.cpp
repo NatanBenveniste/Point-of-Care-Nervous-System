@@ -448,7 +448,7 @@ void loop() {
           stateDone = true;
         }
 
-        if(now - bpCuff.holdStartMs >= 240000UL && !hrm.collecting && !hrm.hrvDone) { // normal 240000UL
+        if(now - bpCuff.holdStartMs >= 0 && !hrm.collecting && !hrm.hrvDone) { // start immediately for demo
           hrm.beginMeasurement();
         }
 

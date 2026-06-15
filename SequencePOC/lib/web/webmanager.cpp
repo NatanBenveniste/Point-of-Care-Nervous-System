@@ -172,7 +172,7 @@ void WebManager::bpStimProg(const float vBat) {
         batteryHtml(vBat) + 
         "<div class='center readable'>"
         "<h1>Measuring HRV</h1>"
-        "<p class='subhead'>(With 5 Minute Cuff Stimulus)</p>"
+        "<p class='subhead'>(With 1 Minute Cuff Stimulus)</p>"
         "<div class='ellipsis'>. . .</div>"
         "<p class='instruction'>Press START again once cuff is fully inflated to begin the holding measurement.</p>"
         "<p class='instruction'>Please remain seated and still while HRV is measured with the cuff stimulus.</p>"

@@ -230,7 +230,7 @@ void DisplayManager::bpStimProg(const float vBat) {
     centerText("Measuring HRV", 100);
 
     display.setFont(&FreeSerif9pt7b);
-    centerText("(With 5 Minute Cuff Stimulus)", 128);
+    centerText("(With 1 Minute Cuff Stimulus)", 128);
 
     display.setFont(&FreeSerif24pt7b);
     centerText(". . .", 170);
